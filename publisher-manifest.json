@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "9596eceb93dc76f1c9e1db28",
+  "owner": "jcpaept",
+  "repo": "page-104977c31a8544f3bd5fd7b6",
+  "title": "萌喵加速(Nirvana)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "104977c31a8544f3bd5fd7b6",
+      "a": "萌喵加速(Nirvana)",
+      "b": "Clash Mi客户端快速下载",
+      "entity": "萌喵加速(Nirvana)",
+      "brand": "萌喵加速(Nirvana)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3b1c1f9497fb6e2ae9a273c52c454d4179fc5a90a8cfa5a60aae75d0bafb6e3c",
+      "content": {
+        "primary_entity": "萌喵加速(Nirvana)",
+        "keyword1": "萌喵加速(Nirvana)",
+        "keyword2": "Clash Mi客户端快速下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 及路由器等设备可按系统选择对应客户端。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选合适套餐，即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松连接",
+          "AI_DESCRIPTION": "，专注为海外访问提供网络加速服务，支持 Clash Mi 等多款主流客户端。套餐分为基础版、旗舰版与团队版，按月或按年付费灵活选择。节点覆盖常用地区，配合订阅链接可在电脑、手机及路由器上快速完成配置。",
+          "AI_FEATURES_INTRO": "从设备数量、流量大小到计费周期，萌喵加速的套餐设计覆盖个人到团队的不同使用场景。",
+          "AI_FEATURES_TITLE": "套餐功能亮点",
+          "AI_FEATURE_TEXT_1": "基础版含每月 100GB 流量，支持 3 台设备在线，适合个人日常网页与轻量流媒体使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供每月 300GB 流量与 5 台设备，并针对游戏和流媒体做线路优化。",
+          "AI_FEATURE_TEXT_3": "团队版可达每月 1000GB 流量与 20 台设备，支持企业定制路由和专属客户经理。",
+          "AI_FEATURE_TITLE_1": "个人轻量使用",
+          "AI_FEATURE_TITLE_2": "进阶流媒体与游戏",
+          "AI_FEATURE_TITLE_3": "团队多设备场景",
+          "AI_GUIDE_INTRO": "先确定设备数量和流量需求，再按客户端文档导入订阅，即可完成配置。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "萌喵加速(Nirvana)提供基础版、旗舰版与团队版三档套餐，覆盖从个人到团队的不同设备数量和流量需求。配合 Clash Mi 等客户端，可按系统选择对应版本安装并导入订阅，快速开始海外网络访问。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐灵活可选",
+          "AI_HIGHLIGHT_2": "支持按年付费更划算",
+          "AI_HIGHLIGHT_3": "多平台客户端配置",
+          "AI_PLANS_INTRO": "基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备并优化游戏线路，团队版每月 1000GB 流量支持 20 台设备。按年付可享优惠，年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量需求，从基础版、旗舰版或团队版中选择合适方案。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的同时在线设备数量、节点类型及流媒体或游戏适配情况。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档，将订阅导入 Clash Mi 或其他推荐客户端并启用连接。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按文档配置订阅",
+          "AI_VISUAL_TITLE": "萌喵加速套餐与客户端配置",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_ANSWER_1": "先看同时在线设备数量：3 台以内可选基础版，5 台左右考虑旗舰版，20 台规模适合团队版。再结合每月 100GB、300GB、1000GB 的流量档位决定。",
+          "AI_FAQ_QUESTION_2": "套餐是否支持按年付费？",
+          "AI_FAQ_ANSWER_2": "三档套餐均提供按年付费选项。基础版按年付 ¥150/年，旗舰版按年付 ¥350/年，团队版按年付 ¥850/年，可按使用周期选择月付或年付。",
+          "AI_FAQ_QUESTION_3": "一个账号能同时登录几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出限制时，新设备可能无法同时保持连接。",
+          "AI_FAQ_QUESTION_4": "订阅导入后无法连接怎么办？",
+          "AI_FAQ_ANSWER_4": "先确认订阅地址是否完整复制，再检查客户端版本是否支持当前配置格式。若仍无法连接，可切换其他线路或节点后重试。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合对延迟敏感的游戏、直播和流媒体播放场景，同时在线设备上限为 5 台。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "8c2910db2f80af0cd2b9b44e08588e8bfab6a6a07bd3c1546a8a61804af803b0",
+    "sitemap.xml": "de9373e96154362b2132bd7a870dc22da5ac8d08cece7e959113bcf94a7899fd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "943bd0e89303259cbe72fb63588ce58b275b1e0eb10ae08f4fa7ca8f5f7e0581"
+}
